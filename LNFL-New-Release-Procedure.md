@@ -4,6 +4,7 @@ For the purposes of this documentation, the assumed LNFL release version is v3.3
 
 ```
 git clone --recursive git@github.com:AER-RC/LNFL.git
+cd LNFL
 git branch v3.3
 git checkout v3.3
 ... (copy over modified files)
@@ -17,6 +18,7 @@ Alternatively, commit and push new code to master branch:
 
 ```
 git clone --recursive git@github.com:AER-RC/LNFL.git
+cd LNFL
 ... (copy over modified files)
 git commit -a -m 'code changes for LNFL v3.3'
 git push origin master
@@ -38,11 +40,6 @@ tar xvf lnfl_v3.3.tar.gz
 mv LNFL-3.3/ lnfl
 ```
 
-6. pull release into local version (automated every Sunday evening)
+6. Local version update
 
-```
-cd /nas/project/rc/rc1/lnfl_local_version
-git pull
-```
-
-7. build local version (automated every Sunday evening)
+This procedure is identical to the one for [LBLRTM](https://github.com/AER-RC/LBLRTM/wiki/LBLRTM-New-Release-Procedure).
